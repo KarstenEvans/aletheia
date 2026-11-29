@@ -1,9 +1,10 @@
 # The Aging Battlefield: What If We Could Stop Our Bodies Fighting Themselves?
 
-**AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026; updated 19 November 2026**  
+**AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026**  
+**Research update:** 29 November 2026 — consolidated October and November research, including the 15-PGDH repair pathway.
 **Status:** Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
 
-![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.png)
+![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.jpg)
 
 *Illustrative visual only: not microscopy, not measured data, and not a proven unified mechanism.*
 
@@ -53,13 +54,38 @@ Ageing can nonetheless change the marrow niche: the support cells, vessels, nerv
 
 That raises our second hypothesis: **might a less well-regulated marrow environment help generate immune cells that sustain inflammation, which in turn undermines metabolic tissues?**
 
-## 5. The gut may amplify the noise
+## 5. The gut shapes inflammatory and metabolic signals
 
 The gut microbiome helps process food and produces metabolites that influence immune and metabolic signalling. One candidate is **lipopolysaccharide (LPS)**, a component of the outer membrane of many Gram-negative bacteria. In experimental systems, LPS can activate the **TLR4** immune receptor and suppress beige-fat thermogenic responses [6].
 
 But this is not proof that blood LPS rises steadily in every ageing human, or that the microbiome inevitably becomes depleted. Measuring very low levels of biologically active gut-derived LPS is difficult. The right research question is about **barrier function, inflammatory signalling and metabolites**, not simply 'more bacteria equals more ageing'.
 
 Likewise **FGF21**, a metabolic signalling hormone, often rises rather than falls with ageing. One human study found higher blood FGF21 in older adults without a matching loss of measured receptor-related gene expression in subcutaneous fat [9]. More hormone does not necessarily mean more biological benefit, but reduced responsiveness cannot be assumed either.
+
+### 5.1. Some microbial changes may be protective adaptations
+
+A study reported on **16 November 2026** adds a useful possibility: an ageing microbiome may also develop functions that help preserve metabolism. Researchers found a bile-acid modification pattern in centenarians, then enhanced bacterial **bile salt hydrolase (BSH)** activity in aged mice using engineered gut bacteria. The mice had improved insulin sensitivity and other metabolic changes. Human longevity was an association; neither human treatment benefit nor lifespan extension was established [14]. This account uses the university report and the supplied article; the new paper's full methods were not accessible for this update.
+
+BSH removes attached glycine or taurine from bile acids. Other microbial enzymes can then perform further transformations. Different BSH enzymes prefer different substrates, so the resulting molecules matter more than a single “BSH level” [17]. This gives our research map another branch alongside SCFAs, C15 and microbial NAD precursors.
+
+### 5.2. How it fits “inhibit the inhibitors”
+
+Our working principle is **relieve harmful constraints on maintenance while preserving useful controls**. We must name the molecule, tissue and function before deciding which direction to change it.
+
+| Research connection | Fit with the model | Evidence boundary |
+|---|---|---|
+| Bile-acid signalling | A candidate way to change the environment in which metabolic maintenance operates | New mouse intervention plus human association [14] |
+| Lithocholic acid and AMPK | A separate experiment links sirtuins and reduced v-ATPase activity to AMPK activation [15] | A mechanistic lead; the new BSH result has not been assigned to this pathway |
+| Metformin and intestinal FXR | One experimentally supported route involves **lower** activity of a particular bacterial BSH [16] | Direction depends on the bile-acid mixture and biological setting |
+| Inflammation, CD38 and NAD | Could favourable microbial signals reduce the drivers of excess NAD consumption? | A research hypothesis joining existing evidence; not a measured result of the new BSH report |
+
+The practical use now is to improve our questions and evidence map. Selecting a food or probiotic to reproduce the engineered-bacterium result needs human evidence. Detailed mechanisms, competing explanations and proposed measurements are in the [updated Internal War research notes](https://karstenevans.github.io/aletheia/aletheia-go/02-the-gut-brain-fuel-switch.pdf), with educational cards in [Aletheia Mellitus Knowledge](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-metabolic-health.md).
+
+### 5.3. Bile handling adds a two-way question
+
+Diabetes does not identify a single bile defect: synthesis, meal-triggered release, recycling and composition need separate investigation. The follow-up also identifies **imidazole propionate**, a microbial signal that can interfere with useful metabolic responses, and preliminary bile-acid/checkpoint findings relevant to senescent-cell shielding. These belong in our map with their distinct evidence limits.
+
+The [Related Ageing War research](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md) documents the human comparisons, experimental mechanisms and falsifiable questions. It also examines resistant starch, taurine and reverse links from host CD38 biology to bile metabolism. The question becomes: **which harmful interference can we remove, and which useful function should we preserve or restore?**
 
 ## 6. The extraordinary CAR-T result: a single treatment in mice
 
@@ -99,53 +125,69 @@ For example, what if we could preserve the ability of macrophages to clear dead 
 
 We don't yet know whether a combination of these ideas can materially slow human ageing. The challenge is to test them rigorously while avoiding the tempting but mistaken assumption that everything linked on a map is connected by cause and effect.
 
-## 10. The new immune-clearance battlefield: T cells, macrophages, CD47 and CD38 (19 November 2026)
+## 10. The immune-clearance battlefield: T cells, macrophages, CD47 and CD38
 
-The preceding article asked whether ageing can be understood partly as a breakdown in normal maintenance. New work on **cellular senescence and pancreatic cancer** gives this question a more precise, testable form: **some unwanted cells may avoid clearance, while nearby immune cells become less effective or metabolically stressed**. The mechanisms are related, but not one proven universal cascade.
+T cells and macrophages have different jobs. Cytotoxic T cells recognise and kill selected targets using perforin and granzymes. CAR-T cells are engineered T cells with a chosen recognition target. Monocytes are white blood cells; many macrophages arise from them, although some tissue macrophages develop from embryonic precursors. Macrophages engulf cells and debris, recycle material and participate in antigen presentation. That cleanup can promote immunity or tolerance. A fluorescent video of a T cell striking a tumour cell illustrates killing, not macrophage phagocytosis or proof of any particular checkpoint.
 
-### Two different immune-cell jobs
+In cell and animal experiments, senescent cells raised **CD47 and its processing enzymes QPCT/QPCTL**, resisted engulfment and suppressed the clearance of neighbouring apoptotic corpses by direct contact, independent of SASP in that study [18]. A distinct 2026 pancreatic cancer study showed that tumour IL-18 → STAT1 → CD47 enabled macrophage evasion; reducing IL-18 improved clearance and KRAS-inhibitor effects in mice [19]. IL-18 can instead stimulate anti-tumour immunity in other contexts; blocking its inhibitor IL-18BP has been explored experimentally [34]. Senescent cells are not cancer cells: normal senescence can limit uncontrolled growth and aid repair.
 
-- A **cytotoxic T cell** is a lymphocyte, a white blood cell. It can recognise a target via its T-cell receptor and kill using perforin and granzymes. **CAR-T cells** are T cells engineered to recognise selected surface markers. A circulating monocyte is also a white blood cell; many macrophages arise from monocytes, although some tissue macrophages develop from embryonic precursors.
-- A **macrophage** engulfs selected cells and debris (phagocytosis/efferocytosis), recycles material and may communicate with T cells through antigen-presentation networks. This cleanup can promote either protective immunity or immune tolerance, depending on context.
+A separate mechanism is SASP → macrophage CD38 → NAD+ decline [2,3]. High CD38 in exhausted CD8+ T cells was associated with impaired NAD metabolism and immunotherapy resistance in patient-derived melanoma models [20]. Cell-contact immune suppression and inflammatory NAD depletion are different processes. They have not been demonstrated as one complete cause-and-effect loop in humans.
 
-A widely shared fluorescent-video demonstration of a yellow T cell striking a magenta tumour cell illustrates the *T-cell killing* stage, not macrophage phagocytosis. The video is not direct evidence of CD38, CD47, QPCTL or phosphatidylserine.
+### Reveal, redirect and preserve
 
-### Where cancer and senescence overlap
+- **Expose a selected 'eat-me' signal:** altered pyrimidine synthesis (CAD/DHODH) depleted tumour UMP in mouse pancreatic cancer models, increased outer-surface phosphatidylserine (PS), and promoted macrophage engulfment without reducing CD47 [21]. PS is a lipid, not a substitute protein for CD47. It can also promote immune tolerance.
+- **Modify the finishing step:** QPCTL-dependent pyroglutamate formation enables CD47 to bind macrophage SIRPα [22]. Changing CD47 maturation or its long/short 3′-UTR-dependent trafficking is a research strategy, not tumour-selective therapy [35]. CD48 is a different active immune glycoprotein, not an inert replacement. Mature red cells cannot make new CD47, but their precursors and normal nucleated cells do; systemic targeting remains risky.
+- **The two-switch problem:** ATP11A/ATP11C and CDC50A (TMEM30A) return PS to the inner membrane; XKR8 or TMEM16F enables scrambling. Fast outward exposure generally requires a route across the membrane as well as removal of the inward brake. Normal PS regulation is essential to coagulation, clearance and cell integrity [36].
+- **Counterexample:** chronic PS exposure in mouse colon tumours increased immunosuppressive macrophages and tumour growth, whereas reducing or masking PS improved experimental outcomes in that model [37]. The pancreatic cancer findings do not establish that more outer PS is universally beneficial. Measure cell viability, PS location, CD47 function, macrophage state, engulfment and lasting immune outcomes.
+- **Redirect surveillance:** uPAR-directed senolytic CAR-T cells improved several metabolic outcomes in mice [10]. Preserve healthy-cell CD47, normal immune defence and useful senescence; do not assume every checkpoint should be removed.
 
-In cell and animal models, **senescent cells increased CD47** and the CD47-processing enzymes **QPCT/QPCTL**. These cells resisted engulfment and, through direct contact, reduced macrophages' ability to clear other apoptotic corpses. This contact-dependent effect was **independent of the senescence-associated secretory phenotype (SASP)** in that study [14].
+## 11. What if the repair crew is still there? Cartilage, muscle and 15-PGDH
 
-In a distinct 2026 pancreatic cancer study, **tumour IL-18 -> STAT1 -> CD47** promoted macrophage evasion. Reducing IL-18 in mouse models improved macrophage-mediated tumour clearance and KRAS-inhibitor effects [15].
+On 29 November 2026 ScienceAlert revisited a Stanford discovery first published online in November 2025 and appearing in Science in March 2026 [23,26]. **15-hydroxyprostaglandin dehydrogenase (15-PGDH, HPGD)** degrades prostaglandins including PGE2, a signal involved in tissue repair. In aged or injured mouse knee cartilage, enzyme inhibition restored cartilage measures and improved pain-related behaviour. Short experiments in human knee-replacement cartilage explants also found a regenerative response. The new matrix-producing chondrocyte states appeared to arise from existing cells changing their gene-expression programmes rather than detectable stem-cell proliferation. This is not clinical proof of joint regrowth.
 
-These studies show a *shared immune-evasion strategy*, not that senescent cells are cancerous. Senescence can prevent uncontrolled proliferation and assist wound healing; cancer cells, in contrast, escape cell-cycle growth controls.
+In 2021, inhibiting the enzyme improved muscle mass and strength in aged mice [24]. In 2023, nerve injury was found to induce 15-PGDH; experimental inhibition improved neuromuscular junction restoration and strength in denervation models [29,33]. A 2026 mouse study found improved muscle regeneration and strength recovery during semaglutide-associated weight loss when 15-PGDH was inhibited [30]. This does not establish human muscle repair or the same response to tirzepatide. MF-300 is an investigational oral inhibitor in early clinical development; sponsor-reported safety or pharmacokinetics do not establish treatment efficacy. Stanford patent and commercial interests should be considered [31].
 
-### A separate but potentially intersecting energy problem
+### The prostaglandin paradox
 
-Other experiments show senescent-cell **SASP inflammatory signals** can increase **CD38-expressing macrophages**, contributing to tissue NAD+ consumption [2,3]. In a 2025 melanoma study, high CD38 in exhausted **CD8+ T cells** was associated with impaired NAD+ metabolism and resistance to immunotherapy in patient-derived tumour models [16].
+A November 2026 study describes excessive COX–prostaglandin signalling promoting cellular senescence and impaired skeletal-muscle recovery [32]. Other studies support restoring deficient PGE2–EP4 signalling. These are not interchangeable interventions or identical biological settings. The enzyme can restrain tumour-promoting signalling in some tissues; PGE2 can contribute to pain and inflammation. The evidence supports a compartment-specific, time-sensitive research question, not indiscriminate systemic inhibition [25,38].
 
-**Important separation:** CD47/QPCT(L) *cell-contact-mediated suppression of corpse clearance* and SASP -> macrophage CD38/NAD+ *secreted inflammatory signalling* are distinct experimentally supported mechanisms. They have **not** been demonstrated as one complete cause-and-effect loop in ageing humans. Neither study establishes that lower tissue NAD+ directly explains an individual person's tiredness.
+## 12. Go Walkabout: the gut, marrow, muscle and metabolic connections
 
-### Do we need to inhibit everything? No.
+**Marrow:** a 2015 mouse study found 15-PGDH inhibition enhanced recovery following marrow transplantation and regeneration in colon and liver injury models [39]. A 2022 study linked it to haematopoietic and gastrointestinal fitness in aged mice [40]. In 2025, aged-mouse transplantation experiments found improved haematopoietic recovery and reduced age-associated myeloid bias in secondary transplants [41]. This is a particularly relevant link to the original marrow-niche hypothesis; it does not prove normal human marrow rejuvenation.
 
-We can investigate how to **restore, reveal and redirect** normal immunity:
+**Gut:** a November 2026 Science Advances paper identified a microbial NAD+ precursor, (amide-)N-methylnicotinamide (N-MNA), that supported intestinal stem-cell renewal and repair in flies and mice, with human-cell evidence [42]. A separate October study identified gut microbial pentadecanoic acid (C15:0) as a mediator of reduced atherosclerosis in mice, linked to hepatic LDL receptor expression [43]. SCFAs (acetate, propionate and butyrate), C15 and N-MNA are distinct metabolites; no generic probiotic, fibre or supplement has been shown to reproduce all of these outcomes in humans.
 
-1. **Reveal an 'eat-me' signal:** in 2025 mouse pancreatic cancer models, altered pyrimidine metabolism promoted surface phosphatidylserine (PS) and macrophage uptake **without lowering CD47** [17]. PS is a lipid, not a protein, and persistent PS exposure can also support immune suppression.
-2. **Change how newly made CD47 functions:** QPCTL modifies CD47 during protein maturation so it binds macrophage SIRPα effectively. This suggests studying *production-line differences* between tumour cells and healthy tissues [18].
-3. **Retarget immune surveillance:** engineered uPAR-directed CAR-T cells cleared some senescent cells and improved several metabolic readouts in mice [10]. This is **not** an established anti-ageing treatment in humans.
-4. **Protect healthy cells:** red blood cells normally need CD47; mature red cells do not make new CD47, but developing red cells and other healthy nucleated cells do. A systemic intervention is not automatically safe.
+**Bile handling:** retain the 17 November research in section 5. The additional questions are whether specific microbial BSH activities change taurine availability or bile-acid signals in ways that affect barrier function, imidazole propionate (distinct from SCFA propionate), insulin signalling or metformin response. Human resistant-starch evidence and experimental findings suggest context-specific microbial effects, not one universal BSH direction [44–47]. Preliminary bile-acid/checkpoint studies need functional cell-clearance measurements, not marker changes alone [48].
 
-### Open invitation: join the Aging Battlefield
+**The NAD connection:** type-I 15-PGDH is NAD+-dependent; it reduces NAD+ to NADH as it oxidises PGE2 to 15-keto-PGE2 [38]. CD38 hydrolyses NAD+, so the two enzymes do not have equivalent effects on NAD pools. Sirtuins use NAD+ for their reactions. A link between tissue redox state, PGE2 turnover, CD38 and sirtuin-dependent repair is testable, but its direction and causal importance remain unknown. The apparent shared feature is regulation of maintenance, not proof of a single master pathway.
 
-If you work on T-cell exhaustion, macrophage efferocytosis, senescence, CD38/NAD+, CD47/SIRPalpha, QPCT/QPCTL, PS, or cancer immunology: **what have we missed?** Where does the shared mechanism really stop? Which experiment would prove or disprove a connection? What safety problem have we underestimated?
+**Joint-cell metabolism:** a March 2026 study linked semaglutide to GLP-1R–AMPK–PFKFB3 and a shift from glycolysis towards oxidative phosphorylation in inflamed cartilage cells in mice [27]. A separate report implicated AKT/mTOR inhibition and autophagy [28]; another paper linked muscle mitochondrial glutamine metabolism to osteoarthritis in mice [49]. The observations suggest a muscle–joint metabolic relationship worth testing, independently of body weight. Human pain relief does not demonstrate cartilage regeneration; results cannot be generalised to all GLP-1 drugs.
 
-This is an editorial research map, **not a clinical proposal**. Please bring *primary papers, contrary evidence, and testable ideas*. We will record corrections alongside the hypotheses rather than treating an attractive story as proof.
+**Targeted and conditional repair:** the ARPA-H NITRO programme supports multiple strategies, including Duke sustained-release drug approaches, Colorado Boulder injectable repair, Columbia living scaffolds and Washington University inflammation/mechanical-load-responsive genetic circuits [50,51]. The last approach is an example of activating repair as needed, rather than permanently blocking a regulator. Most of these approaches remain experimental; clinical benefit and durability need testing.
 
-**Related Aletheia research notes:** [Aletheia Ageing War: Inhibit the Inhibitors](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md).
+![Evidence map: CD38, CD47 and 15-PGDH affect different maintenance processes](assets/aging-battlefield-pathways.svg)
 
-## 11. Help us go walkabout
+*Conceptual diagram; arrows describe separate constraints, not a proven shared causal pathway.*
+
+## 13. The Ageing War target map — preserve the useful brakes
+
+| Target or pathway | Proposed research direction | Evidence boundary |
+|---|---|---|
+| SASP → macrophage CD38 | Reduce excessive NAD+ consumption | Mouse tissue mechanism; normal immune function matters |
+| CD47/SIRPα, QPCT/L, PS | Restore selected cell clearance | Opposing tumour-model results; protect blood cells |
+| 15-PGDH → PGE2 breakdown | Restore local regenerative signalling | Animal and human explant evidence; excess PGE2 also harmful |
+| BSH, bile acids, N-MNA and SCFAs | Preserve beneficial microbial outputs | Distinct mechanisms, species and metabolites; human causal benefit unproven |
+| SIRT1, AMPK, autophagy, mitochondrial metabolism | Support cellular maintenance | Cell/animal findings; no universal intervention |
+| uPAR CAR-T, PD-L1, SGLT2 | Target selected persistent senescent cells | Preclinical; preserve useful senescence and immunity |
+| Conditional repair and tissue engineering | Activate repair at a specific place and time | Experimental delivery, safety and durability |
+
+The next experiments should measure HPGD activity, PGE2 and 15-keto-PGE2, NAD+/NADH, senescence markers, macrophage state, actual muscle force, tissue structure and pain separately. In joints, distinguish cartilage from synovium and underlying bone. In the spine, distinguish discs, ligaments, tendons and endplates from knee articular cartilage. In the gut, measure local metabolites and barrier outcomes; in marrow, distinguish blood-cell output from stem-cell renewal. Compare local vs systemic exposure, timing and safety, including oncologic risk. Record null and contradictory results. Human clinical trials, not the attractiveness of the map, must establish therapeutic usefulness.
+
+## 14. Help us go walkabout
 
 This is the first **AletheiaGo** open research article, written through a human–AI investigation. It is an invitation, not a declaration of discovery.
 
-Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellular senescence, brown/beige fat, gut microbial signals or metabolism? Have we missed a paper? Have we connected two things that shouldn't be connected? Can you suggest an experiment that would distinguish cause from correlation?
+Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellular senescence, brown/beige fat, gut microbial signals, cartilage, muscle, PGE2 signalling or metabolism? Have we missed a paper? Have we connected two things that shouldn't be connected? Can you suggest an experiment that would distinguish cause from correlation?
 
 **Please challenge it, add sources and suggest the next unexpected dot to join.** We will publish corrections, identify unsupported claims and keep hypotheses separate from results.
 
@@ -170,20 +212,49 @@ Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellula
 11. (2024). SGLT2 inhibition eliminates senescent cells and alleviates pathological aging. *Nature Aging*. https://www.nature.com/articles/s43587-024-00642-y
 12. (2025). A nitroalkene derivative of salicylate, SANA, induces creatine-dependent thermogenesis and promotes weight loss. *Nature Metabolism*. https://www.nature.com/articles/s42255-025-01311-z
 13. (2025). Bone marrow niches for hematopoietic stem cells in homeostasis and aging. *Experimental Hematology*. https://www.sciencedirect.com/science/article/pii/S0301472X25000402
+14. Dantas Machado AC et al. (2026). Microbial bile acid deconjugation counters metabolic decline in aging. *Cell Metabolism*. https://doi.org/10.1016/j.cmet.2026.10.016 . Source accessed: [UC San Diego report, 16 November 2026](https://today.ucsd.edu/story/gut-microbiome-activity-linked-to-exceptional-longevity-may-support-healthier-aging); full paper methods not independently reviewed here.
+15. Qu Q et al. (online 2024; 2025 issue). Lithocholic acid binds TULP3 to activate sirtuins and AMPK to slow down ageing. *Nature*. https://doi.org/10.1038/s41586-024-08348-2 ; [open manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC12222023/).
+16. Sun L et al. (2018). Gut microbiota and intestinal FXR mediate the clinical benefits of metformin. *Nature Medicine*. https://doi.org/10.1038/s41591-018-0222-4 ; [open manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC6479226/).
+17. Foley MH et al. (2023). Bile salt hydrolases shape the bile acid landscape and restrict Clostridioides difficile growth in the murine gut. *Nature Microbiology*. https://doi.org/10.1038/s41564-023-01337-7 . Supports enzyme specificity and chemistry, not a human longevity claim.
+18. Schloesser D et al. (2023). Senescent cells suppress macrophage-mediated corpse removal via upregulation of the CD47-QPCT/L axis. J Cell Biol. https://doi.org/10.1083/jcb.202207097
+19. Sun X et al. (2026). Depletion of endogenous IL-18 suppresses pancreatic cancer progression and enhances KRAS inhibitor efficacy. Gastroenterology. https://doi.org/10.1053/j.gastro.2026.10.383
+20. Revach O-Y et al. (2025). Overcoming resistance to immunotherapy by targeting CD38 in human tumor explants. Cell Reports Medicine. https://doi.org/10.1016/j.xcrm.2025.102210
+21. Zhao J et al. (2025). Targeting plasticity in pyrimidine synthesis potentiates macrophage-mediated phagocytosis in pancreatic cancer models. JCI. https://doi.org/10.1172/JCI193370
+22. Logtenberg MEW et al. (2019). Glutaminyl cyclase is an enzymatic modifier of CD47–SIRPα. Nature Medicine. https://doi.org/10.1038/s41591-019-0356-z
+23. Singla et al. (online 2025; 2026 issue). 15-PGDH inhibition and cartilage regeneration. Science. https://doi.org/10.1126/science.adx6649
+24. Palla AR et al. (2021). Inhibition of 15-PGDH rejuvenates aged muscle mass and strength. Science. https://pubmed.ncbi.nlm.nih.gov/33303683/
+25. (2026). 15-PGDH inhibition in osteoarthritis: compartment-specific disease modification. Bone Research. https://doi.org/10.1038/s41413-026-00589-3
+26. ScienceAlert (29 November 2026). Breakthrough that restores aging joints may help treat osteoarthritis (secondary report). https://www.sciencealert.com/breakthrough-that-restores-aging-joints-may-help-treat-osteoarthritis
+27. Qin H et al. (2026). Semaglutide ameliorates osteoarthritis progression through a weight loss-independent metabolic restoration mechanism. Cell Metabolism. https://pubmed.ncbi.nlm.nih.gov/41666927/
+28. (2026). Semaglutide and GLP-1R-mediated autophagy in OA. https://pubmed.ncbi.nlm.nih.gov/42381999/
+29. (2023). Regeneration of neuromuscular synapses after acute and chronic denervation by inhibiting 15-PGDH. https://pubmed.ncbi.nlm.nih.gov/37820010/
+30. Nalbandian et al. (2026). 15-PGDH inhibition promotes muscle repair and strength recovery during GLP-1 receptor agonist-induced weight loss. PNAS. https://doi.org/10.1073/pnas.2606533123
+31. Epirium Bio. Investigational pipeline (sponsor source). https://epirium.com/pipeline/
+32. (November 2026). Excessive COX–prostaglandin signaling promotes cellular senescence and impaired skeletal muscle recovery in aging. https://pmc.ncbi.nlm.nih.gov/articles/PMC13768205/
+33. (2026). Reactivating young muscle regenerative pathways in ageing through inhibition of 15-PGDH (review). https://pubmed.ncbi.nlm.nih.gov/43017731/
+34. (2020). IL-18BP is a secreted immune checkpoint and barrier to IL-18 immunotherapy. Nature. https://doi.org/10.1038/s41586-020-2422-6
+35. (2015). Alternative 3′ UTRs act as scaffolds to regulate membrane protein localization. Nature. https://doi.org/10.1038/nature14321
+36. Segawa K et al. (2014). Caspase-mediated cleavage of phospholipid flippase for apoptotic phosphatidylserine exposure. Science. https://doi.org/10.1126/science.1252809
+37. Xue et al. (2022). Mobilizing phospholipids on tumor plasma membrane implicates PS externalization blockade for cancer immunotherapy. Cell Reports. https://doi.org/10.1016/j.celrep.2022.111582
+38. (2026). 15-PGDH as a therapeutic target in musculoskeletal aging (review). Molecules. https://www.mdpi.com/1420-3049/31/23/4302
+39. Zhang Y et al. (2015). Inhibition of 15-PGDH potentiates tissue regeneration. Science. https://pubmed.ncbi.nlm.nih.gov/26068857/
+40. (2022). 15-PGDH regulates hematopoietic and gastrointestinal fitness during aging. https://pubmed.ncbi.nlm.nih.gov/35587945/
+41. (2025). 15-PGDH inhibition enhances hematopoietic regeneration during aging. https://pubmed.ncbi.nlm.nih.gov/40608981/
+42. Han J et al. (2026). The (amide-)N-methylnicotinamide is a microbe-derived NAD+ precursor that drives gut stem cell renewal. Science Advances. https://doi.org/10.1126/sciadv.aef2882
+43. (2026). A gut microbial odd-chain fatty acid alleviates atherosclerosis in mice. Nature. https://doi.org/10.1038/s41586-026-11142-x
+44. Koh A et al. (2018). Microbially produced imidazole propionate impairs insulin signaling through mTORC1. Cell. https://pubmed.ncbi.nlm.nih.gov/30401435/
+45. Koh A et al. (2020). Microbial imidazole propionate affects responses to metformin. Cell Metabolism. https://pmc.ncbi.nlm.nih.gov/articles/PMC7546034/
+46. Ahmadi S et al. (2020). Probiotic cocktail and gut microbiota/taurine/tight junction axis. JCI Insight. https://insight.jci.org/articles/view/132055
+47. Li H et al. (2024). Resistant starch intake facilitates weight loss by reshaping gut microbiota. Nature Metabolism. https://www.nature.com/articles/s42255-024-00988-y
+48. Tan J et al. (2026). Intestinal pooling of taurine conjugated bile acids is associated with tissue aging and senescent immune evasion. Front Immunol. https://doi.org/10.3389/fimmu.2026.1845117
+49. (2026). Semaglutide targets muscle mitochondria to regulate glutamine metabolism and treat osteoarthritis (mouse study). https://pubmed.ncbi.nlm.nih.gov/42305583/
+50. ARPA-H. Novel Innovations for Tissue Regeneration in Osteoarthritis (NITRO). https://arpa-h.gov/explore-funding/programs/nitro
+51. WashU Medicine (October 2026). Osteoarthritis therapy study advances with $17 million from ARPA-H. https://source.washu.edu/2026/10/osteoarthritis-therapy-study-advances-with-17-million-from-arpa-h/
 
-14. Schloesser D et al. (2023). Senescent cells suppress macrophage-mediated corpse removal via upregulation of the CD47-QPCT/L axis. *J Cell Biol*. https://doi.org/10.1083/jcb.202207097
-15. Sun X et al. (2026). Depletion of Endogenous IL-18 Suppresses Pancreatic Cancer Progression, Reprograms the Tumor Microenvironment, and Enhances KRAS Inhibitor Efficacy. *Gastroenterology*. https://doi.org/10.1053/j.gastro.2026.10.383
-16. Revach O-Y et al. (2025). Overcoming resistance to immunotherapy by targeting CD38 in human tumor explants. *Cell Reports Medicine*. https://doi.org/10.1016/j.xcrm.2025.102210
-17. Zhao J et al. (2025). Targeting plasticity in the pyrimidine synthesis pathway potentiates macrophage-mediated phagocytosis in pancreatic cancer models. *J Clin Invest*. https://doi.org/10.1172/JCI193370
-18. Logtenberg MEW et al. (2019). Glutaminyl cyclase is an enzymatic modifier of the CD47-SIRPalpha axis and a target for cancer immunotherapy. *Nature Medicine*. https://doi.org/10.1038/s41591-019-0356-z
+**Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
 
-**Research integrity:** This is an editorial synthesis of published work, not a systematic review. All observational associations and experimental mechanisms must be independently replicated before being treated as general human causal relationships. No personal treatment recommendations are made.
+[Related Ageing War knowledge](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md) · [Resources and Christmas reading](01-the-aging-battlefield-rsc.htm)
 
+### Aletheia | Connected projects
 
-
----
-
-### Aletheia article links
-
-[♧ Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) · [♧ Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol) · [🌳 Aletheia, the Worldwide AI site](https://karstenevans.github.io/aletheia/) · [Swindon.org.uk](https://swindon.org.uk/)
-
+[Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) · [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol) · [Aletheia Go](https://karstenevans.github.io/aletheia/aletheia-go/) · [Aletheia, the Worldwide AI site](https://karstenevans.github.io/aletheia/) · [Swindon.org.uk](https://swindon.org.uk/)
