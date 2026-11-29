@@ -1,7 +1,7 @@
 # The Aging Battlefield: What If We Could Stop Our Bodies Fighting Themselves?
 
-**AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026; updated 19 November 2026**  
-**Status:** Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
+**AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026; updated 19 November 2026; joint-repair revision draft 29 November 2026**  
+**Status:** Revision draft for owner review; not published. Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
 
 ![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.png)
 
@@ -141,7 +141,29 @@ This is an editorial research map, **not a clinical proposal**. Please bring *pr
 
 **Related Aletheia research notes:** [Aletheia Ageing War: Inhibit the Inhibitors](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md).
 
-## 11. Help us go walkabout
+## 11. What if the repair crew is still there? Cartilage, muscle and 15-PGDH (29 November 2026)
+
+Perhaps the most encouraging part of the Aging Battlefield is not that we can add new cells, but that some existing cells may still be capable of repairing their surroundings.
+
+In a study first published online on 27 November 2025 and appearing in *Science* in March 2026, Singla and colleagues found more of an enzyme called **15-PGDH** in aged or injured mouse knee cartilage. The enzyme breaks down prostaglandins including **PGE2**, a signal involved in regeneration. Blocking the enzyme restored cartilage measures and improved pain-related behaviour in mice. Short experiments using cartilage taken from human knee-replacement operations also showed a regenerative response [19].
+
+The surprising finding was that existing cartilage cells (chondrocytes) appeared to change their gene-expression programmes rather than regenerate through a wave of stem-cell proliferation. The investigators found more matrix-producing cartilage-cell states and fewer hypertrophic-like cells. A 2021 study had already shown improved muscle mass and strength in old mice after inhibition of the same enzyme [20]. The oral investigational inhibitor MF-300 has entered early safety testing for sarcopenia, but that is not proof that it restores joints in people.
+
+**Inhibit the inhibitors?** This fits our working philosophy alongside CD38/NAD+ and CD47-mediated immune clearance. However, these are distinct biological mechanisms, not one established pathway. 15-PGDH also has protective roles: prostaglandins can contribute to inflammation and pain, and the enzyme can restrain tumour-promoting signalling in certain tissues. A locally targeted, time-limited intervention may have a different risk profile from prolonged systemic inhibition [21]. We must not assume that more PGE2 is always better.
+
+### Cartilage has an energy problem too
+
+A March 2026 study reported that semaglutide protected cartilage in experimental mice even when weight changes were controlled. The proposed GLP-1R–AMPK–PFKFB3 pathway shifted inflamed cartilage cells toward mitochondrial oxidative metabolism. A separate 2026 study implicated GLP-1R-mediated inhibition of AKT/mTOR and restoration of autophagy, a cellular recycling process [22,23]. These are fascinating connections to the metabolic and maintenance themes above. They do not establish weight-independent cartilage regeneration in humans or equivalent effects for other GLP-1-based drugs.
+
+### Repair only when the body needs it
+
+The November 2026 news roundup also describes the ARPA-H NITRO programme, where several teams are developing therapies intended to regenerate cartilage and underlying bone. One WashU approach delivers genetic instructions that respond to local inflammation or excessive loading, produce repair-promoting proteins, and stop when the triggering signals recede [24,25]. The animal findings are promising; clinical effectiveness remains unknown. The principle of responsive repair may be as important as blocking a molecular brake.
+
+Our next questions: does age-related HPGD elevation coexist with senescence, SASP, CD38 or NAD+ changes in the same tissue? Do cartilage repair and pain move together? Can an intervention spare useful prostaglandin regulation? Are similar effects measurable in tendons, ligaments or spinal discs? The knee experiments do **not** establish those extensions.
+
+The original ScienceAlert report of 29 November 2026 revisits the 2025 discovery while adding related 2026 research [26]. This is a research update, not a new human treatment recommendation.
+
+## 12. Help us go walkabout
 
 This is the first **AletheiaGo** open research article, written through a human–AI investigation. It is an invitation, not a declaration of discovery.
 
@@ -176,6 +198,17 @@ Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellula
 16. Revach O-Y et al. (2025). Overcoming resistance to immunotherapy by targeting CD38 in human tumor explants. *Cell Reports Medicine*. https://doi.org/10.1016/j.xcrm.2025.102210
 17. Zhao J et al. (2025). Targeting plasticity in the pyrimidine synthesis pathway potentiates macrophage-mediated phagocytosis in pancreatic cancer models. *J Clin Invest*. https://doi.org/10.1172/JCI193370
 18. Logtenberg MEW et al. (2019). Glutaminyl cyclase is an enzymatic modifier of the CD47-SIRPalpha axis and a target for cancer immunotherapy. *Nature Medicine*. https://doi.org/10.1038/s41591-019-0356-z
+
+19. Singla M et al. (online 2025; issue 2026). Inhibition of 15-hydroxy prostaglandin dehydrogenase promotes cartilage regeneration. *Science*. https://doi.org/10.1126/science.adx6649
+20. Palla AR et al. (2021). Inhibition of prostaglandin-degrading enzyme 15-PGDH rejuvenates aged muscle mass and strength. *Science*. https://pubmed.ncbi.nlm.nih.gov/33303683/
+21. (2026). 15-PGDH inhibition in osteoarthritis: PGE2 skeletal interoception, cartilage regeneration and compartment-managed disease modification. *Bone Research*. https://doi.org/10.1038/s41413-026-00589-3
+22. Qin et al. (2026). Semaglutide ameliorates osteoarthritis progression through a weight loss-independent metabolic restoration mechanism. *Cell Metabolism*. https://pubmed.ncbi.nlm.nih.gov/41666927/
+23. (2026). Semaglutide alleviates osteoarthritis independent of weight loss via GLP-1R-mediated activation of autophagy through AKT/mTOR inhibition. https://pubmed.ncbi.nlm.nih.gov/42381999/
+24. ARPA-H. Novel Innovations for Tissue Regeneration in Osteoarthritis (NITRO). https://arpa-h.gov/explore-funding/programs/nitro
+25. WashU Medicine (October 2026). Osteoarthritis therapy study advances with $17 million from ARPA-H. https://source.washu.edu/2026/10/osteoarthritis-therapy-study-advances-with-17-million-from-arpa-h/
+26. MacDonald F. (29 November 2026). Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis. *ScienceAlert*. https://www.sciencealert.com/breakthrough-that-restores-aging-joints-may-help-treat-osteoarthritis
+27. (2022). Recent advances in studies of 15-PGDH as a key enzyme for the degradation of prostaglandins. https://www.sciencedirect.com/science/article/pii/S1567576921008122
+28. Epirium Bio. Investigational pipeline and Phase 1 programme (sponsor source; conflicts of interest disclosed in [19]). https://epirium.com/pipeline/
 
 **Research integrity:** This is an editorial synthesis of published work, not a systematic review. All observational associations and experimental mechanisms must be independently replicated before being treated as general human causal relationships. No personal treatment recommendations are made.
 
