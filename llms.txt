@@ -38,6 +38,7 @@ This project-level guide covers https://karstenevans.github.io/aletheia/. Siblin
 - [The Big Hug Theory Aletheia](https://karstenevans.github.io/aletheia/articles/The_Big_Hug_Theory_Aletheia.pdf): Consult source for exact audience and status.
 - [make a will family handover legacy](https://karstenevans.github.io/aletheia/articles/make-a-will-family-handover-legacy.pdf): Consult source for exact audience and status.
 - [the ai mirror house](https://karstenevans.github.io/aletheia/articles/the-ai-mirror-house.pdf): Consult source for exact audience and status.
+- [The Earworm Pandemic](https://karstenevans.github.io/aletheia/articles/the-earworm-pandemic.pdf): AI-assisted musical satire, IT wordplay and the science of earworms; a GP-YOU case study.
 - [ToomorrowMan and the Missing Yesterday](https://github.com/KarstenEvans/aletheia-app/blob/main/stories/ToomorrowMan-and-the-Missing-Yesterday.md): A parcel posted tomorrow leads ToomorrowMan and AI-PI to Swindon's Mechanics’ Institution.
 - [ToomorrowMan and the Case of the Missing AI](https://github.com/KarstenEvans/aletheia-app/blob/main/stories/ToomorrowMan-and-the-Case-of-the-Missing-AI.md): fiction, Storyteller, story
 - [ToomorrowMan and the Sunday That Forgot the Sun](https://github.com/KarstenEvans/aletheia-app/blob/main/stories/ToomorrowMan-and-the-Sunday-That-Forgot-the-Sun.md): The Department of Applied Impossibility considers borrowing sunshine from tomorrow.

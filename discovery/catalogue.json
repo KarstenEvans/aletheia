@@ -136,7 +136,8 @@
     "https://karstenevans.github.io/aletheia/articles/the-big-hug-theory.html",
     "https://karstenevans.github.io/aletheia/",
     "https://karstenevans.github.io/aletheia/discovery/",
-    "https://karstenevans.github.io/aletheia/docs/"
+    "https://karstenevans.github.io/aletheia/docs/",
+    "https://karstenevans.github.io/aletheia/articles/the-earworm-pandemic.pdf"
   ],
   "entries": [
     {
@@ -393,6 +394,15 @@
       "repository": "aletheia",
       "path": "articles/the-ai-mirror-house.pdf",
       "source": "https://github.com/KarstenEvans/aletheia/blob/main/articles/the-ai-mirror-house.pdf",
+      "status": "source-confirmed; live recheck pending"
+    },
+    {
+      "category": "Worldwide PDFs",
+      "title": "The Earworm Pandemic",
+      "url": "https://karstenevans.github.io/aletheia/articles/the-earworm-pandemic.pdf",
+      "repository": "aletheia",
+      "path": "articles/the-earworm-pandemic.pdf",
+      "source": "https://github.com/KarstenEvans/aletheia/blob/main/articles/the-earworm-pandemic.pdf",
       "status": "source-confirmed; live recheck pending"
     },
     {
