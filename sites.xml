@@ -43,6 +43,8 @@
     <entry status="repository source confirmed"><title>the big hug theory</title><url>https://github.com/KarstenEvans/aletheia/blob/main/articles/the-big-hug-theory.md</url><source>https://github.com/KarstenEvans/aletheia/blob/main/articles/the-big-hug-theory.md</source><raw>https://raw.githubusercontent.com/KarstenEvans/aletheia/main/articles/the-big-hug-theory.md</raw></entry>
   </collection>
   <collection name="Worldwide AI site">
+    <entry status="source-confirmed; live recheck pending"><title>Aletheia Health</title><url>https://karstenevans.github.io/aletheia/health/</url><source>https://github.com/KarstenEvans/aletheia/blob/main/health/index.html</source></entry>
+    <entry status="source-confirmed; live recheck pending"><title>NAD+: the molecule behind cellular energy</title><url>https://karstenevans.github.io/aletheia/health/nad.html</url><source>https://github.com/KarstenEvans/aletheia/blob/main/health/nad.html</source></entry>
     <entry status="source-confirmed; live recheck pending"><title>Aletheia for AI Agents</title><url>https://karstenevans.github.io/aletheia/agents/</url><source>https://github.com/KarstenEvans/aletheia/blob/main/agents/index.html</source></entry>
     <entry status="source-confirmed; live recheck pending"><title>index</title><url>https://karstenevans.github.io/aletheia/ai-visibility/</url><source>https://github.com/KarstenEvans/aletheia/blob/main/ai-visibility/index.html</source></entry>
     <entry status="source-confirmed; live recheck pending"><title>01 the aging battlefield</title><url>https://karstenevans.github.io/aletheia/aletheia-go/01-the-aging-battlefield.html</url><source>https://github.com/KarstenEvans/aletheia/blob/main/aletheia-go/01-the-aging-battlefield.html</source></entry>
