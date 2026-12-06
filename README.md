@@ -28,6 +28,7 @@ Expect curiosity, practical tools, a little mythology, and humour where it helps
 | --- | --- | --- |
 | **Aletheia Apps** | Small, usable, evidence-aware browser and portable Markdown applications. | [Aletheia Apps project](https://karstenevans.github.io/aletheia-app/) |
 | **Aletheia Knowledge** | Evidence-linked collections, local knowledge and learning resources. | [Aletheia Knowledge project](https://karstenevans.github.io/aletheia-knowledge/) |
+| **Aletheia Health** | Evidence-led health articles and links to research. | [Aletheia Health](https://karstenevans.github.io/aletheia/health/) |
 | **Aletheia Protocol** | Portable records of evidence, uncertainty, decisions and handovers. | [Aletheia Protocol repository](https://github.com/KarstenEvans/aletheia-protocol) |
 | **Thalia Protocol** | A complementary open approach to understanding and creating humour. | [Thalia Protocol repository](https://github.com/KarstenEvans/thalia-protocol) |
 | **Aletheia Learn** | Accessible courses on AI and practical reasoning. | [Aletheia Learn App](https://karstenevans.github.io/aletheia-app/aletheia-learn/aletheia-learn.htm) |
