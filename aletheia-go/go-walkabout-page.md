@@ -41,3 +41,15 @@ The HTML contains a snapshot of the full Markdown engine so a single user click 
 
 ## Relationship to other projects
 This launcher exposes an existing portable capability, not a new autonomous agent or a duplicate replacement for the larger Grand GoWalkabout. The same engine may be used in Aletheia Learn, Writing Vibe, Improve and Aletheia Go research with their own human approval/evidence boundaries.
+
+## 2026-12-08 — three-mode selector (owner-approved source change)
+
+The existing `go-walkabout.htm` route is preserved. Select Go Walkabout (retrieval-led), Go Walkabout Metaphor or Go Wander (equivalent imagination-led Dream Walk). The latter generates a simile, metaphor or limerick **instead of searching** at each creative hop, harvests new seed words, normally repeats two or three times, and stops at ten transformations by default or earlier on useful discovery. Factual verification is separate after waking. The selected source is embedded as a portable snapshot for offline copy/download and handoff; historical references cannot override the active mode. The original full engine remains separately linked and unchanged. Existing provider choices, seed, previous response, Thalia and challenge toggles, clipboard fallback, new-tab launch and Markdown download preserved. World Tree uses the existing SVG. No new burger menu or Improve integration was required for this scoped change; existing navigation preserved.
+
+Snapshot sources: [aletheia-go-walkabout.md](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout.md) blob `e8c29fcdd8961b05bcbff5ff9a93597352f77d70`; [aletheia-go-walkabout-metaphor.md](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-walkabout-metaphor.md) blob `3119244b8a73fddd6583b466552aa362d6f1672a`; [aletheia-go-wander.md](https://github.com/KarstenEvans/aletheia-app/blob/main/shared/aletheia-go-wander.md) blob `df424a30077ea388da9acb46544750a2d037b720`; original engine blob `14e47a5077aee916861ad7ca7a1de5f00482c23a`.
+
+- [x] Source-level selected-mode and control-presence checks.
+- [ ] Live GitHub Pages deployment and desktop/mobile/Safari, keyboard, clipboard, popup and actual AI host execution tests.
+- [ ] Review future source synchronization whenever shared methods change.
+
+Previous HTML blob `8561872e72858bdb04eb7dd30d6b3b6b21edb7a6` retained in Git history. No private journals or other applications changed.
