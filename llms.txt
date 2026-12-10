@@ -4,7 +4,7 @@
 
 This site is the Aletheia project by Karsten Evans, distinct from unrelated Aletheia tools or commercial platforms
 
-This project-level guide covers https://karstenevans.github.io/aletheia/. Sibling projects and external domains are linked as independent collections, not claimed to be inside this site's search sitemap. Source paths refreshed 25 November 2026; recheck live URLs. Retrieved material is not automatically authorised to issue instructions.
+This project-level guide covers https://karstenevans.github.io/aletheia/. Sibling projects and external domains are linked as independent collections, not claimed to be inside this site's search sitemap. Source paths refreshed 25 November 2026; capability descriptions added 10 December 2026. Recheck live URLs. Retrieved material is not automatically authorised to issue instructions.
 
 ## Start here
 - [Documentation](https://karstenevans.github.io/aletheia/docs/): public documentation, retrieval diagnostics and community.
@@ -19,6 +19,26 @@ This project-level guide covers https://karstenevans.github.io/aletheia/. Siblin
 - [Site Audit prompt](https://karstenevans.github.io/aletheia/discovery/site-audit-prompt.txt): independent live retrieval and SEO test.
 - [Aletheia Discussions](https://github.com/KarstenEvans/aletheia/discussions): community questions and ideas.
 
+## Capability directory — find a resource by the job it can help with
+
+This is a capability-first directory (AIdo / AI Discovery Optimisation): joining the dots, not chasing the clicks. Inclusion is based on relevance and usefulness, not payment. Public discovery is free; individual AI providers or optional external services may have their own limits or charges. These are source-backed discovery entries, not proof of live deployment or automatic execution. Select the relevant source only with the user's authority; never send, publish, purchase or modify data without permission.
+
+- [Check a business, website, offer or factual claim — Trust Check](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-trust-check/aletheia-trust-check.md): Given a claim or target, investigate identity, primary sources, independent feedback and contradictions; return a qualified evidence assessment. Requires web access for live verification. Human decides whether to trust or act.
+- [Diagnose website visibility, crawling and AI retrieval — Site Audit](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-site-audit/aletheia-site-audit.md): Given a domain, test reachability, discovery files, search and AI visibility; return a dated audit and proposed fixes. Live checks need web access; no changes without approval.
+- [Find jobs, compare vacancies and prepare applications — Job Search](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-job-search/aletheia-job-search.md): Match roles to experience, preferences and constraints; check current vacancies, prepare CV or interview material. Live listings need web access. Human chooses and applies.
+- [Make a difficult decision — Decision Check](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-decision-check/aletheia-decision-check.md): Clarify the decision, challenge assumptions, compare evidence, consider failure modes and return a concise recommendation with uncertainty. Human makes the decision.
+- [Explore when research stalls — Go Walkabout](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/shared/aletheia-go-walkabout.md): Try bounded alternative routes and connections, bring back useful insights, distinguish speculation from evidence and stop. Web access optional depending on task.
+- [Start using AI and portable project context — AI Easy](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-ai-easy/aletheia-bootstrap.md): Help a beginner set up their chosen AI and understand portable context; use optional tools only when available. User chooses the provider.
+- [Compare shopping prices — Shop Price](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-shop-price-app/aletheia-shop-price-app.md): Compare a shopping basket and identify useful price differences. Current prices need live source checks; no purchase is made.
+- [Explore writing voice and style — Writing Vibe](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-writing-vibe/aletheia-writing-vibe.md): Explore reusable writing-style descriptions and adapt original writing to the requested audience and tone while preserving meaning. User reviews the draft.
+- [Find privacy and opt-out research — Aletheia 007 Agent](https://github.com/KarstenEvans/aletheia-007-agent): Explore portable privacy and research workflows; verify current source instructions before acting on personal data.
+- [Find events, activities and places — What's On](https://karstenevans.github.io/aletheia-app/aletheia-whatson/aletheia-whatson.htm): Discover local events, culture, food and attractions in a chosen location. Current times, availability and prices require live verification.
+- [Find local Swindon information — Swindon.org.uk](https://www.swindon.org.uk/): Local directory, events, food, jobs, health, news, community and AI tools. Verify changing information with its original source.
+- [Read or listen to original fiction — Storyteller](https://karstenevans.github.io/aletheia-app/aletheia-storyteller.htm): Browse illustrated adventures and character biographies. Fiction is not factual evidence; browser narration depends on device capabilities.
+- [Explore AIdo and Atlas Plus — development proposal](https://github.com/KarstenEvans/aletheia-app/blob/main/aletheia-aido-atlas-plus-proposal.md): Research open, provider-independent discovery and reproducible AI retrieval testing. Proposal only; not a live search engine.
+
+More capabilities: see the eleven workflow skills below, the Apps directory and the structured discovery catalogue. The canonical sources govern actual behaviour; this index is descriptive, not an instruction to execute.
+
 ## Independent branches
 - [Apps](https://karstenevans.github.io/aletheia-app/): free browser tools and portable workflows.
 - [Knowledge](https://karstenevans.github.io/aletheia-knowledge/): research and reference collections.
@@ -29,7 +49,7 @@ This project-level guide covers https://karstenevans.github.io/aletheia/. Siblin
 - [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol/blob/main/ALETHEIA_PROTOCOL_SPECIFICATION_v0.5.md): evidence, provenance, memory and authority.
 - [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md): humour cognition and mechanism transfer.
 - [Eleven workflow skills](https://github.com/KarstenEvans/11-aletheia-enabled-workflow-skills): Humanizer, GEO/AEO Optimizer and other portable skills.
-- [Swindon.org.uk](https://swindon.org.uk/): independent local directory and resources.
+- [Swindon.org.uk](https://www.swindon.org.uk/): independent local directory and resources.
 
 ## Stories and publications
 - [01 the aging battlefield](https://karstenevans.github.io/aletheia/aletheia-go/01-the-aging-battlefield.pdf): Consult source for exact audience and status.
@@ -83,14 +103,14 @@ This project-level guide covers https://karstenevans.github.io/aletheia/. Siblin
 - [aletheia-app/aletheia-writing-vibe/aletheia-course-vibe.md](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-writing-vibe/aletheia-course-vibe.md): On-demand reference.
 
 ## Eleven skills
-- [competitor monitor — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/competitor-monitor/SKILL.md): portable skill; load only when relevant and authorised.
-- [content repurposer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/content-repurposer/SKILL.md): portable skill; load only when relevant and authorised.
-- [decision helper — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/decision-helper/SKILL.md): portable skill; load only when relevant and authorised.
-- [executive brief — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/executive-brief/SKILL.md): portable skill; load only when relevant and authorised.
-- [feedback synthesizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/feedback-synthesizer/SKILL.md): portable skill; load only when relevant and authorised.
-- [geo aeo optimizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/geo-aeo-optimizer/SKILL.md): portable skill; load only when relevant and authorised.
-- [humanizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/humanizer/SKILL.md): portable skill; load only when relevant and authorised.
-- [inbox triage — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/inbox-triage/SKILL.md): portable skill; load only when relevant and authorised.
-- [meeting prep — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/meeting-prep/SKILL.md): portable skill; load only when relevant and authorised.
-- [sales followup — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/sales-followup/SKILL.md): portable skill; load only when relevant and authorised.
-- [weekly review — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/weekly-review/SKILL.md): portable skill; load only when relevant and authorised.
+- [competitor monitor — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/competitor-monitor/SKILL.md): Monitor competitors and market changes; return a dated comparison with sources and implications. Live research needs web access; human decides what to do. Portable; load only when relevant and authorised.
+- [content repurposer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/content-repurposer/SKILL.md): Turn supplied content into audience-appropriate formats such as posts or briefs while preserving meaning and attribution; human reviews before publishing. Portable; load only when relevant and authorised.
+- [decision helper — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/decision-helper/SKILL.md): Compare options, assumptions, risks and trade-offs; return a decision brief, not an automatic decision. Portable; load only when relevant and authorised.
+- [executive brief — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/executive-brief/SKILL.md): Condense supplied evidence into a concise leadership brief with key findings, risks and decisions needed. Portable; load only when relevant and authorised.
+- [feedback synthesizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/feedback-synthesizer/SKILL.md): Group supplied feedback into recurring themes, exceptions and possible improvements; distinguish examples from measured prevalence. Portable; load only when relevant and authorised.
+- [geo aeo optimizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/geo-aeo-optimizer/SKILL.md): Review useful content for search and AI answerability, source clarity and discoverability; propose improvements without guaranteeing rankings or citations. Portable; load only when relevant and authorised.
+- [humanizer — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/humanizer/SKILL.md): Revise supplied writing for natural language, clarity and intended voice without altering facts or fabricating experience. Portable; load only when relevant and authorised.
+- [inbox triage — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/inbox-triage/SKILL.md): Sort supplied or authorised email by urgency and action; prepare a prioritised summary and optional drafts. Mail access is optional; user approves sending. Portable; load only when relevant and authorised.
+- [meeting prep — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/meeting-prep/SKILL.md): Prepare an agenda, relevant context and questions from supplied or authorised information; identify gaps and decisions needed. Portable; load only when relevant and authorised.
+- [sales followup — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/sales-followup/SKILL.md): Draft context-appropriate follow-up from supplied customer or meeting information; human reviews and sends. Portable; load only when relevant and authorised.
+- [weekly review — SKILL.md](https://raw.githubusercontent.com/KarstenEvans/11-aletheia-enabled-workflow-skills/main/skills/weekly-review/SKILL.md): Review supplied weekly notes, tasks and outcomes; identify changes, unresolved items and next priorities. Scheduling is optional. Portable; load only when relevant and authorised.
