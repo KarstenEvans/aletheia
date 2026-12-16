@@ -1,7 +1,7 @@
 # The Aging Battlefield: What If We Could Stop Our Bodies Fighting Themselves?
 
 **AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026**  
-**Research update:** 29 November 2026 — consolidated October and November research, including the 15-PGDH repair pathway.
+**Research update:** 16 December 2026 — Inhibit, Restore, Resolve; dark proteome, regulated RNA fusion and selenium-dependent maintenance. Earlier consolidated research (29 November 2026) is retained.  
 **Status:** Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
 
 ![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.jpg)
@@ -169,7 +169,9 @@ A November 2026 study describes excessive COX–prostaglandin signalling promoti
 
 *Conceptual diagram; arrows describe separate constraints, not a proven shared causal pathway.*
 
-## 13. The Ageing War target map — preserve the useful brakes
+## 13. The Ageing War target map — Inhibit, Restore, Resolve
+
+**Inhibit, Restore, Resolve.** The original "inhibit the inhibitors" approach remains one of three strategies. Inhibit harmful interference selectively; restore missing maintenance capacity; resolve inflammation by completing the clearance and repair process rather than suppressing all immune activity. Discovering previously overlooked molecules, revealing harmful cells and redirecting signals are methods that can support all three. For every candidate, ask which normal function must be preserved and whether the intervention direction depends on the tissue, cell type and disease stage.
 
 | Target or pathway | Proposed research direction | Evidence boundary |
 |---|---|---|
@@ -180,8 +182,74 @@ A November 2026 study describes excessive COX–prostaglandin signalling promoti
 | SIRT1, AMPK, autophagy, mitochondrial metabolism | Support cellular maintenance | Cell/animal findings; no universal intervention |
 | uPAR CAR-T, PD-L1, SGLT2 | Target selected persistent senescent cells | Preclinical; preserve useful senescence and immunity |
 | Conditional repair and tissue engineering | Activate repair at a specific place and time | Experimental delivery, safety and durability |
+| GSDMD-TMEM106A and IL-1β | Discover and selectively regulate amplification | Mouse host-defence/sepsis trade-off; human role unestablished |
+| Micro-MKKS63 | Investigate restoration of microglial energy capacity | Human association and cultured-cell respiration; no treatment proof |
+| SELENOW → Rac1 → mTOR → COX-1 → PGJ2 | Restore efferocytosis and resolve inflammation | Mouse colitis and human tissue association; no general supplementation claim |
+| GPX4 / SELENOI | Restore healthy epithelial protection selectively | Experimental colitis; tumour-protection trade-off |
 
 The next experiments should measure HPGD activity, PGE2 and 15-keto-PGE2, NAD+/NADH, senescence markers, macrophage state, actual muscle force, tissue structure and pain separately. In joints, distinguish cartilage from synovium and underlying bone. In the spine, distinguish discs, ligaments, tendons and endplates from knee articular cartilage. In the gut, measure local metabolites and barrier outcomes; in marrow, distinguish blood-cell output from stem-cell renewal. Compare local vs systemic exposure, timing and safety, including oncologic risk. Record null and contradictory results. Human clinical trials, not the attractiveness of the map, must establish therapeutic usefulness.
+
+## 13.1. What if some of the instructions are missing from our map? The dark proteome
+
+The earlier sections ask what happens when the body's maintenance systems interfere with one another. New research suggests a more fundamental problem: we may not yet have a complete inventory of the molecules that control those systems.
+
+The human genome contains many short or noncanonical open reading frames (sequences that can be translated). In May 2026, the TransCODE Consortium reported peptide-level evidence for about a quarter of 7,264 investigated noncanonical reading frames, using data from 95,520 proteomics experiments [52]. The authors use **peptidein** for a translated product whose status as a functional protein remains uncertain. Detecting a molecule is not the same as knowing its job.
+
+### An inflammation amplifier with two faces
+
+In September 2026, Venezia and colleagues reported that inflammatory stimulation in mouse macrophages promoted interactions between distant genetic loci and the production of fused RNA messages. One resulting hybrid protein, **GSDMD-TMEM106A**, cooperated with conventional gasdermin D to increase membrane pore formation and IL-1β release [53]. This is regulated RNA fusion, not a change to the inherited DNA sequence, and the hybrid protein is not necessarily a microprotein.
+
+Here is the striking result for our project: mice lacking the hybrid were better protected from lethal sepsis, yet their antibacterial defences were impaired. Increased expression had the opposite trade-off. An amplifier of useful defence can also amplify harmful inflammation. This is a concrete experimental example of why simply taking away a biological brake or accelerator is insufficient.
+
+The same specific fusion was not identified in the human immune-cell samples examined by the researchers. Whether this particular mechanism is conserved in humans or contributes to chronic inflammaging, senescent-cell signalling or CD38-dependent NAD+ depletion remains unknown. IL-1β and IL-18 are distinct cytokines; the experiment does not establish the previously discussed IL-18–STAT1–CD47 pathway as a consequence of this fusion.
+
+### The brain's maintenance crew needs energy too
+
+A separate September 2026 study mapped small protein products in more than 600 postmortem human frontal cortex samples. Researchers found spectral support for 1,067 microproteins absent from reviewed UniProtKB entries. A 63-amino-acid product of the MKKS locus, **micro-MKKS63**, was less abundant in Alzheimer's disease tissue; experimental loss of this product reduced mitochondrial respiration in cultured human microglia [54]. Microglia are the brain's resident immune cells.
+
+Our article has already linked immune-cell metabolism, NAD+ and tissue maintenance. The new result gives us another independently supported example of a relationship between immune-cell energy production and a previously overlooked protein. It does not establish that NAD+ depletion drives the microprotein change, that restoring it prevents Alzheimer's disease, or that the same mechanism operates in peripheral macrophages. The brain-tissue observation is an association; the cell-culture experiment supports a specific mechanistic effect, not a clinical outcome.
+
+Cancer researchers are also examining how microproteins affect tumour biology and immune recognition [55]. Mitochondrial-derived peptides, including humanin, MOTS-c and the small humanin-like peptides, are a related but distinct research area in metabolic ageing [56]. None of these findings validates commercial peptide products or an anti-ageing treatment.
+
+### Three new dots to test, not assume
+
+- **Immune regulation:** Are inflammation-associated RNA fusions or small protein products altered in ageing human macrophage subsets, and do their levels track CD38 activity, NAD+ availability, IL-1β release or clearance of damaged cells?
+- **Energy and repair:** Does the loss of micro-MKKS63 alter NAD+/NADH balance or microglial clearance, independently of mitochondrial respiration? Do changes precede disease or follow it?
+- **Selective recognition:** Can reproducibly detected noncanonical peptides help distinguish harmful cells from healthy cells, while preserving antibacterial defence and normal tissue repair?
+
+These are Aletheia research questions, not results of the cited studies. A useful test would measure the actual protein product rather than infer it from the conventional gene's RNA abundance, establish which cells make it, perturb it selectively, and measure protective as well as harmful consequences.
+
+**The revised principle:** before deciding which signal to inhibit, restore or redirect, establish whether the map of that signal is complete. Perhaps some of the apparent breakdown in cooperation involves instructions we have not yet learned to read. That remains an open research possibility, not a unified explanation for ageing.
+
+## 13.2. The selenium-dependent cleanup crew: protect the lining and finish inflammation
+
+The dark-proteome findings make us ask what signals were missing from the map. A study published on 11 December 2026 offers a complementary question: what if the body already has a repair mechanism but lacks a necessary component?
+
+Lee et al. found that the small selenium-containing protein **selenoprotein W (SELENOW)** helps macrophages engulf apoptotic cells. In their experimental system, SELENOW supported Rac1 activity, mTOR signalling and expression of COX-1 (PTGS1), promoting production of PGD2-derived prostaglandins including Δ12-PGJ2. Mice with myeloid-specific Selenow deletion failed to recover normally from chemically induced colitis; administration of Δ12-PGJ2 improved recovery. Human ulcerative-colitis tissue data showed reduced COX-1 expression, an association rather than an intervention result [57].
+
+This is a **pro-resolution pathway**, not simply an anti-inflammatory blockade. Earlier experimental literature describes selenium-dependent changes in macrophage lipid mediators and inflammatory cytokines including IL-1β [58]. It provides a useful counterpoint to the GSDMD-TMEM106A inflammation amplifier discussed above. No direct SELENOW–hybrid protein, CD38/NAD+, or CD47 interaction is demonstrated by these studies. COX-1, PGD2/PGJ2 and the earlier 15-PGDH/PGE2 repair pathway should be distinguished: prostaglandin identity, tissue, timing and cellular source matter.
+
+### Protect the barrier as well as clear the debris
+
+A distinct selenium-containing enzyme, glutathione peroxidase 4 (GPX4), reduces membrane lipid hydroperoxides. A 2011 study found greater GPX4 expression towards the tips of human small-intestinal villi; a 2024 cell and mouse study linked selenium to GPX4-dependent protection against epithelial ferroptosis during experimental colitis [59,60]. These results support an epithelial-protection research branch alongside macrophage clearance; they do not demonstrate regrowth of human villi after supplementation. The colon, where ulcerative colitis occurs, has crypts but not the small intestine's normal villi.
+
+A further 2024 counterexample makes the need for selectivity clear: **SELENOI** protected intestinal epithelial cells from ferroptosis through ether-lipid balance in experimental systems. Its deletion impaired normal intestinal regeneration but also reduced colonic tumour growth in the tested models. GPX4 overexpression did not rescue the SELENOI-deficient phenotype in those experiments, supporting a distinct mechanism [66]. A strategy that protects healthy intestinal cells may also protect malignant cells; the clinical balance is unresolved.
+
+### What human evidence actually says
+
+A 2024 UK Biobank cohort analysis associated lower dietary selenium intake with higher subsequent IBS incidence. A separate low-selenium mouse experiment found visceral hypersensitivity, colon injury, altered bile-related metabolic pathways and reduced abundance of Bifidobacterium and Akkermansia [61]. It did not test whether supplementation improves IBS in humans, and the chemically or nutritionally induced mouse pathology is not equivalent to human IBS.
+
+A 2023 randomized trial in 100 people with mild-to-moderate active ulcerative colitis tested selenomethionine as an adjunct to usual care (200 micrograms daily for ten weeks). Clinical improvement was reported in 38% versus 6% with placebo; circulating IL-17 decreased, whereas IL-10 did not differ significantly [62]. An earlier report from a matching regimen found greater blood-cell SIRT1 gene expression but no statistically significant PGC-1α increase [63]. These reports may overlap in participants and should not be counted as independent replication without trial-level confirmation. Clinical symptom scores do not prove endoscopic healing, and IBS, ulcerative colitis and Crohn's disease are distinct diagnoses. No general supplementation recommendation follows.
+
+### Three research questions
+
+- Does low selenium status reduce SELENOW-dependent corpse clearance in defined human intestinal macrophage populations, and can correcting deficiency restore it without weakening infection defence?
+- Do GPX4-mediated epithelial protection and SELENOW-mediated clearance independently or jointly influence barrier integrity, microbial signals and chronic inflammation? Measure each rather than assuming a single pathway.
+- Do these processes change macrophage CD38/NAD metabolism or senescent-cell clearance? This is a proposed connection, not a reported result.
+
+Selenium adequacy is not the same as high-dose supplementation. EFSA's adult tolerable upper intake level is 255 micrograms per day from all sources, including food [64]. Brazil-nut selenium content varies widely. Trials have also raised concerns about adverse glucose outcomes from higher-dose selenium in some populations [65]. These are reasons to preserve nutrient sufficiency without assuming more is better, particularly in metabolic-ageing research.
+
+**Research principle:** the immune system needs the means to end inflammation, not just the ability to start it. Sometimes restoring a missing maintenance function may be more useful than inhibiting another signal.
 
 ## 14. Help us go walkabout
 
@@ -251,7 +319,25 @@ Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellula
 50. ARPA-H. Novel Innovations for Tissue Regeneration in Osteoarthritis (NITRO). https://arpa-h.gov/explore-funding/programs/nitro
 51. WashU Medicine (October 2026). Osteoarthritis therapy study advances with $17 million from ARPA-H. https://source.washu.edu/2026/10/osteoarthritis-therapy-study-advances-with-17-million-from-arpa-h/
 
-**Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
+52. Deutsch EW et al. (2026). Expanding the human proteome with microproteins and peptideins. Nature. https://doi.org/10.1038/s41586-026-10459-x
+53. Venezia O et al. (2026). Functional chimeric mRNAs encode proteins in mammalian immunity. Nature. https://doi.org/10.1038/s41586-026-10982-x
+54. Miller B et al. (2026). A microprotein atlas of the human frontal cortex in Alzheimer's disease. Nature Aging. https://doi.org/10.1038/s43587-026-01207-x
+55. (Online 2024). Microproteins in cancer: identification, biological functions, and clinical implications. Trends in Genetics (review). https://pubmed.ncbi.nlm.nih.gov/39379206/
+56. (2022). Mitochondria-derived peptides in aging and healthspan (review). https://pubmed.ncbi.nlm.nih.gov/35499074/
+
+57. Lee TJ et al. (2026). Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation. Science Advances. https://pubmed.ncbi.nlm.nih.gov/43171482/
+58. (2018). Selenium and Selenoproteins in Gut Inflammation—A Review. https://pmc.ncbi.nlm.nih.gov/articles/PMC5874522/
+59. (2011). Induction of glutathione peroxidase 4 expression during enterocytic cell differentiation. https://pubmed.ncbi.nlm.nih.gov/21252226/
+60. (2024). Selenium alleviates dextran sulfate sodium-induced colitis and inhibits ferroptosis of intestinal epithelial cells via upregulating glutathione peroxidase 4. https://pubmed.ncbi.nlm.nih.gov/39285673/
+61. (2024). Selenium deficiency induces irritable bowel syndrome: Analysis of UK Biobank data and experimental studies in mice. https://pubmed.ncbi.nlm.nih.gov/38896900/
+62. Khazdouz M et al. (2023). The effect of selenium supplementation on disease activity and immune-inflammatory biomarkers in patients with mild-to-moderate ulcerative colitis: a randomized, double-blind, placebo-controlled clinical trial. https://doi.org/10.1007/s00394-023-03214-9
+63. Khazdouz M et al. (2020). Effect of Selenium Supplementation on Expression of SIRT1 and PGC-1α Genes in Ulcerative Colitis Patients. https://pubmed.ncbi.nlm.nih.gov/33204668/
+64. EFSA (2023). Scientific opinion on the tolerable upper intake level for selenium. https://doi.org/10.2903/j.efsa.2023.7704
+65. (2007). Effects of long-term selenium supplementation on the incidence of type 2 diabetes: a randomized trial. https://pubmed.ncbi.nlm.nih.gov/17620655/
+
+66. (2024). SELENOI functions as a key modulator of ferroptosis pathway in colitis and colorectal cancer. Advanced Science. https://pmc.ncbi.nlm.nih.gov/articles/PMC11267378/
+
+**Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. December 2026 additions checked against primary publisher, PubMed and PMC records and available study extracts; not a complete methods audit or systematic review. The Nature news report is a secondary account of the Miller study, not independent replication. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
 
 [Related Ageing War knowledge](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md) · [Resources and Christmas reading](01-the-aging-battlefield-rsc.htm)
 
