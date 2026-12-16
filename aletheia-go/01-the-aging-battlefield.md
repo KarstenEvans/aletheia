@@ -2,6 +2,7 @@
 
 **AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026**  
 **Research update:** 29 November 2026 — consolidated October and November research, including the 15-PGDH repair pathway.
+**Review draft — 16 December 2026:** proposed dark-proteome and RNA-fusion addition; not yet released in the HTML/PDF edition.  
 **Status:** Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
 
 ![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.jpg)
@@ -183,6 +184,38 @@ A November 2026 study describes excessive COX–prostaglandin signalling promoti
 
 The next experiments should measure HPGD activity, PGE2 and 15-keto-PGE2, NAD+/NADH, senescence markers, macrophage state, actual muscle force, tissue structure and pain separately. In joints, distinguish cartilage from synovium and underlying bone. In the spine, distinguish discs, ligaments, tendons and endplates from knee articular cartilage. In the gut, measure local metabolites and barrier outcomes; in marrow, distinguish blood-cell output from stem-cell renewal. Compare local vs systemic exposure, timing and safety, including oncologic risk. Record null and contradictory results. Human clinical trials, not the attractiveness of the map, must establish therapeutic usefulness.
 
+## 13.1. What if some of the instructions are missing from our map? The dark proteome
+
+The earlier sections ask what happens when the body's maintenance systems interfere with one another. New research suggests a more fundamental problem: we may not yet have a complete inventory of the molecules that control those systems.
+
+The human genome contains many short or noncanonical open reading frames (sequences that can be translated). In May 2026, the TransCODE Consortium reported peptide-level evidence for about a quarter of 7,264 investigated noncanonical reading frames, using data from 95,520 proteomics experiments [52]. The authors use **peptidein** for a translated product whose status as a functional protein remains uncertain. Detecting a molecule is not the same as knowing its job.
+
+### An inflammation amplifier with two faces
+
+In September 2026, Venezia and colleagues reported that inflammatory stimulation in mouse macrophages promoted interactions between distant genetic loci and the production of fused RNA messages. One resulting hybrid protein, **GSDMD-TMEM106A**, cooperated with conventional gasdermin D to increase membrane pore formation and IL-1β release [53]. This is regulated RNA fusion, not a change to the inherited DNA sequence, and the hybrid protein is not necessarily a microprotein.
+
+Here is the striking result for our project: mice lacking the hybrid were better protected from lethal sepsis, yet their antibacterial defences were impaired. Increased expression had the opposite trade-off. An amplifier of useful defence can also amplify harmful inflammation. This is a concrete experimental example of why simply taking away a biological brake or accelerator is insufficient.
+
+Whether this particular mechanism is conserved in humans or contributes to chronic inflammaging, senescent-cell signalling or CD38-dependent NAD+ depletion remains unknown. IL-1β and IL-18 are distinct cytokines; the experiment does not establish the previously discussed IL-18–STAT1–CD47 pathway as a consequence of this fusion.
+
+### The brain's maintenance crew needs energy too
+
+A separate September 2026 study mapped small protein products in more than 600 postmortem human frontal cortex samples. Researchers found spectral support for 1,067 microproteins absent from reviewed UniProtKB entries. A 63-amino-acid product of the MKKS locus, **micro-MKKS63**, was less abundant in Alzheimer's disease tissue; experimental loss of this product reduced mitochondrial respiration in cultured human microglia [54]. Microglia are the brain's resident immune cells.
+
+Our article has already linked immune-cell metabolism, NAD+ and tissue maintenance. The new result gives us another independently supported example of a relationship between immune-cell energy production and a previously overlooked protein. It does not establish that NAD+ depletion drives the microprotein change, that restoring it prevents Alzheimer's disease, or that the same mechanism operates in peripheral macrophages. The brain-tissue observation is an association; the cell-culture experiment supports a specific mechanistic effect, not a clinical outcome.
+
+Cancer researchers are also examining how microproteins affect tumour biology and immune recognition [55]. Mitochondrial-derived peptides, including humanin, MOTS-c and the small humanin-like peptides, are a related but distinct research area in metabolic ageing [56]. None of these findings validates commercial peptide products or an anti-ageing treatment.
+
+### Three new dots to test, not assume
+
+- **Immune regulation:** Are inflammation-associated RNA fusions or small protein products altered in ageing human macrophage subsets, and do their levels track CD38 activity, NAD+ availability, IL-1β release or clearance of damaged cells?
+- **Energy and repair:** Does the loss of micro-MKKS63 alter NAD+/NADH balance or microglial clearance, independently of mitochondrial respiration? Do changes precede disease or follow it?
+- **Selective recognition:** Can reproducibly detected noncanonical peptides help distinguish harmful cells from healthy cells, while preserving antibacterial defence and normal tissue repair?
+
+These are Aletheia research questions, not results of the cited studies. A useful test would measure the actual protein product rather than infer it from the conventional gene's RNA abundance, establish which cells make it, perturb it selectively, and measure protective as well as harmful consequences.
+
+**The revised principle:** before deciding which signal to inhibit, restore or redirect, establish whether the map of that signal is complete. Perhaps some of the apparent breakdown in cooperation involves instructions we have not yet learned to read. That remains an open research possibility, not a unified explanation for ageing.
+
 ## 14. Help us go walkabout
 
 This is the first **AletheiaGo** open research article, written through a human–AI investigation. It is an invitation, not a declaration of discovery.
@@ -251,7 +284,13 @@ Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellula
 50. ARPA-H. Novel Innovations for Tissue Regeneration in Osteoarthritis (NITRO). https://arpa-h.gov/explore-funding/programs/nitro
 51. WashU Medicine (October 2026). Osteoarthritis therapy study advances with $17 million from ARPA-H. https://source.washu.edu/2026/10/osteoarthritis-therapy-study-advances-with-17-million-from-arpa-h/
 
-**Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
+52. Deutsch EW et al. (2026). Expanding the human proteome with microproteins and peptideins. Nature. https://doi.org/10.1038/s41586-026-10459-x
+53. Venezia O et al. (2026). Functional chimeric mRNAs encode proteins in mammalian immunity. Nature. https://doi.org/10.1038/s41586-026-10982-x
+54. Miller B et al. (2026). A microprotein atlas of the human frontal cortex in Alzheimer's disease. Nature Aging. https://doi.org/10.1038/s43587-026-01207-x
+55. (Online 2024). Microproteins in cancer: identification, biological functions, and clinical implications. Trends in Genetics (review). https://pubmed.ncbi.nlm.nih.gov/39379206/
+56. (2022). Mitochondria-derived peptides in aging and healthspan (review). https://pubmed.ncbi.nlm.nih.gov/35499074/
+
+**Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. December 2026 addition checked against indexed publisher/primary-study abstracts and available study extracts; not a complete methods audit or systematic review. The Nature news report is a secondary account of the Miller study, not independent replication. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
 
 [Related Ageing War knowledge](https://github.com/KarstenEvans/aletheia-knowledge/blob/main/knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md) · [Resources and Christmas reading](01-the-aging-battlefield-rsc.htm)
 
