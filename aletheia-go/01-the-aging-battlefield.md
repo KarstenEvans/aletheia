@@ -2,7 +2,7 @@
 
 **AletheiaGo | Go Walkabout | Research article 001 | 17 October 2026**  
 **Research update:** 29 November 2026 — consolidated October and November research, including the 15-PGDH repair pathway.
-**Review draft — 16 December 2026:** proposed dark-proteome and RNA-fusion addition; not yet released in the HTML/PDF edition.  
+**Review draft — 16 December 2026:** proposed dark-proteome, RNA-fusion and selenium-resolution additions; not yet released in the HTML/PDF edition.  
 **Status:** Evidence-led thought experiment. Not a medical recommendation or a claim of a new discovery.
 
 ![Conceptual illustration of marrow, immune-cell clearance, adipose tissue and gut microbes](assets/aging-battlefield-concept.jpg)
@@ -216,6 +216,34 @@ These are Aletheia research questions, not results of the cited studies. A usefu
 
 **The revised principle:** before deciding which signal to inhibit, restore or redirect, establish whether the map of that signal is complete. Perhaps some of the apparent breakdown in cooperation involves instructions we have not yet learned to read. That remains an open research possibility, not a unified explanation for ageing.
 
+## 13.2. The selenium-dependent cleanup crew: protect the lining and finish inflammation
+
+The dark-proteome findings make us ask what signals were missing from the map. A study published on 11 December 2026 offers a complementary question: what if the body already has a repair mechanism but lacks a necessary component?
+
+Lee et al. found that the small selenium-containing protein **selenoprotein W (SELENOW)** helps macrophages engulf apoptotic cells. In their experimental system, SELENOW supported Rac1 activity, mTOR signalling and expression of COX-1 (PTGS1), promoting production of PGD2-derived prostaglandins including Δ12-PGJ2. Mice with myeloid-specific Selenow deletion failed to recover normally from chemically induced colitis; administration of Δ12-PGJ2 improved recovery. Human ulcerative-colitis tissue data showed reduced COX-1 expression, an association rather than an intervention result [57].
+
+This is a **pro-resolution pathway**, not simply an anti-inflammatory blockade. Earlier experimental literature describes selenium-dependent changes in macrophage lipid mediators and inflammatory cytokines including IL-1β [58]. It provides a useful counterpoint to the GSDMD-TMEM106A inflammation amplifier discussed above. No direct SELENOW–hybrid protein, CD38/NAD+, or CD47 interaction is demonstrated by these studies. COX-1, PGD2/PGJ2 and the earlier 15-PGDH/PGE2 repair pathway should be distinguished: prostaglandin identity, tissue, timing and cellular source matter.
+
+### Protect the barrier as well as clear the debris
+
+A distinct selenium-containing enzyme, glutathione peroxidase 4 (GPX4), reduces membrane lipid hydroperoxides. A 2011 study found greater GPX4 expression towards the tips of human small-intestinal villi; a 2024 cell and mouse study linked selenium to GPX4-dependent protection against epithelial ferroptosis during experimental colitis [59,60]. These results support an epithelial-protection research branch alongside macrophage clearance; they do not demonstrate regrowth of human villi after supplementation. The colon, where ulcerative colitis occurs, has crypts but not the small intestine's normal villi.
+
+### What human evidence actually says
+
+A 2024 UK Biobank cohort analysis associated lower dietary selenium intake with higher subsequent IBS incidence. A separate low-selenium mouse experiment found visceral hypersensitivity, colon injury, altered bile-related metabolic pathways and reduced abundance of Bifidobacterium and Akkermansia [61]. It did not test whether supplementation improves IBS in humans, and the chemically or nutritionally induced mouse pathology is not equivalent to human IBS.
+
+A 2023 randomized trial in 100 people with mild-to-moderate active ulcerative colitis tested selenomethionine as an adjunct to usual care (200 micrograms daily for ten weeks). Clinical improvement was reported in 38% versus 6% with placebo; circulating IL-17 decreased, whereas IL-10 did not differ significantly [62]. An earlier report from a matching regimen found greater blood-cell SIRT1 gene expression but no statistically significant PGC-1α increase [63]. These reports may overlap in participants and should not be counted as independent replication without trial-level confirmation. Clinical symptom scores do not prove endoscopic healing, and IBS, ulcerative colitis and Crohn's disease are distinct diagnoses. No general supplementation recommendation follows.
+
+### Three research questions
+
+- Does low selenium status reduce SELENOW-dependent corpse clearance in defined human intestinal macrophage populations, and can correcting deficiency restore it without weakening infection defence?
+- Do GPX4-mediated epithelial protection and SELENOW-mediated clearance independently or jointly influence barrier integrity, microbial signals and chronic inflammation? Measure each rather than assuming a single pathway.
+- Do these processes change macrophage CD38/NAD metabolism or senescent-cell clearance? This is a proposed connection, not a reported result.
+
+Selenium adequacy is not the same as high-dose supplementation. EFSA's adult tolerable upper intake level is 255 micrograms per day from all sources, including food [64]. Brazil-nut selenium content varies widely. Trials have also raised concerns about adverse glucose outcomes from higher-dose selenium in some populations [65]. These are reasons to preserve nutrient sufficiency without assuming more is better, particularly in metabolic-ageing research.
+
+**Research principle:** the immune system needs the means to end inflammation, not just the ability to start it. Sometimes restoring a missing maintenance function may be more useful than inhibiting another signal.
+
 ## 14. Help us go walkabout
 
 This is the first **AletheiaGo** open research article, written through a human–AI investigation. It is an invitation, not a declaration of discovery.
@@ -289,6 +317,16 @@ Are you researching marrow fat, immune ageing, macrophage efferocytosis, cellula
 54. Miller B et al. (2026). A microprotein atlas of the human frontal cortex in Alzheimer's disease. Nature Aging. https://doi.org/10.1038/s43587-026-01207-x
 55. (Online 2024). Microproteins in cancer: identification, biological functions, and clinical implications. Trends in Genetics (review). https://pubmed.ncbi.nlm.nih.gov/39379206/
 56. (2022). Mitochondria-derived peptides in aging and healthspan (review). https://pubmed.ncbi.nlm.nih.gov/35499074/
+
+57. Lee TJ et al. (2026). Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation. Science Advances. https://doi.org/10.1126/sciadv.adw8641
+58. (2018). Selenium and Selenoproteins in Gut Inflammation—A Review. https://pmc.ncbi.nlm.nih.gov/articles/PMC5874522/
+59. (2011). Induction of glutathione peroxidase 4 expression during enterocytic cell differentiation. https://pubmed.ncbi.nlm.nih.gov/21252226/
+60. (2024). Selenium alleviates dextran sulfate sodium-induced colitis and inhibits ferroptosis of intestinal epithelial cells via upregulating glutathione peroxidase 4. https://pubmed.ncbi.nlm.nih.gov/39285673/
+61. (2024). Selenium deficiency induces irritable bowel syndrome: Analysis of UK Biobank data and experimental studies in mice. https://pubmed.ncbi.nlm.nih.gov/38896900/
+62. Khazdouz M et al. (2023). The effect of selenium supplementation on disease activity and immune-inflammatory biomarkers in patients with mild-to-moderate ulcerative colitis: a randomized, double-blind, placebo-controlled clinical trial. https://doi.org/10.1007/s00394-023-03214-9
+63. Khazdouz M et al. (2020). Effect of Selenium Supplementation on Expression of SIRT1 and PGC-1α Genes in Ulcerative Colitis Patients. https://pubmed.ncbi.nlm.nih.gov/33204668/
+64. EFSA (2023). Scientific opinion on the tolerable upper intake level for selenium. https://doi.org/10.2903/j.efsa.2023.7704
+65. (2007). Effects of long-term selenium supplementation on the incidence of type 2 diabetes: a randomized trial. https://pubmed.ncbi.nlm.nih.gov/17620655/
 
 **Research integrity:** This is an editorial synthesis, not a systematic review or medical recommendation. Evidence levels are model-specific. The 17 November BSH report was reviewed via institutional coverage; not all older source full texts were re-reviewed. December 2026 addition checked against indexed publisher/primary-study abstracts and available study extracts; not a complete methods audit or systematic review. The Nature news report is a secondary account of the Miller study, not independent replication. Potential commercial conflicts and unknown human efficacy are explicit. No personal health information is included.
 
